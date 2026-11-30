@@ -1,8 +1,6 @@
 # Hi, I'm Fabian 👋
 
-**Cloud Solution Architect @ Microsoft Germany** · based in Coburg · building stuff on the side that hopefully makes someone's workday easier.
-
-🌐 **[jaysons.dev](https://jaysons.dev)** — the friendly entry point to everything below
+based in Coburg · building stuff on the side that hopefully makes someone's workday easier.
 💼 [LinkedIn](https://linkedin.com/in/fabiankupfer) · 📹 [Youtube](https://www.youtube.com/@JaysonBucket)
 
 ---
@@ -23,7 +21,7 @@ Microsoft's newest Copilot capability, **Copilot Cowork**, is moving fast — an
 
 What you'll find:
 
-- --> NEW <-- [Custom Cowork skill NewsCommander](https://github.com/JaysonBucket/NewsCommander) - A personal news-triage system, one curated source catalog, topic-centric filtering, one digest per day. Microsoft news, blogs, events and other resources only.
+- --> under construction <-- [Custom Cowork skill NewsCommander](https://github.com/JaysonBucket/NewsCommander) - A personal news-triage system, one curated source catalog, topic-centric filtering, one digest per day. Microsoft news, blogs, events and other resources only.
 - [Custom skill DailyOps](https://github.com/JaysonBucket/Cowork-DailyOps) - Personal daily-operations system as a Cowork Custom Skill — tasks, customers, stakeholders, and a mail-capture loop for customer-facing roles.
 - **[Chat vs. Skill vs. Agent — full comparison](https://github.com/JaysonBucket/CoworkCustoms/blob/main/docs/Chat-Skill-Agent-Comparison.md)** — feature-by-feature breakdown and decision tree across Copilot Chat, Cowork Custom Skills, Agent Builder Agents, Declarative Agents, and Custom Agents in Copilot Studio
 - **[Custom Skills basics](https://github.com/JaysonBucket/CoworkCustoms/blob/main/docs/CustomSkills.md)** — folder structure, schema, and why Anthropic-style skills can't be ported 1:1
@@ -38,9 +36,6 @@ What you'll find:
 
 ### 🧑‍💻 You're an end user — get more out of Copilot in your daily work
 1. **[Safe AI Learning Path](https://github.com/JaysonBucket/Copilot-Chat-Safe-AI-Learning-Path)** — foundational learning for end users (SCORM-ready)
-2. **[Chat Navigator](https://github.com/JaysonBucket/ChatLotse)** — daily prompt examples, 31-day onboarding agent
-3. **[holidAI](https://github.com/JaysonBucket/HolidAI_agent)** — same idea, holiday-flavored advent edition
-4. **[MakerMate](https://github.com/JaysonBucket/MakerMate)** — get from idea to finished video/visual in Copilot Create, faster
 
 ### 🚀 You drive adoption, comms, or change
 1. **[AI at Work — Adoption Package](https://github.com/JaysonBucket/AI_at_work_adoption_package)** — org-wide knowledge stream with proactive Teams nudges (the big one)
@@ -50,8 +45,7 @@ What you'll find:
 
 ### 🛠️ You build Copilot agents
 1. **[AgentEngineer](https://github.com/JaysonBucket/AgentEngineer)** — lossless delta-editor for agent-source files
-2. **[AgentIconMaker](https://github.com/JaysonBucket/AgentIconMaker)** — guided, M365-compliant icon creation
-3. **[JSONlocalizer](https://github.com/JaysonBucket/JSONlocalizer)** — structure-safe translation for Copilot Studio localization
+2. **[JSONlocalizer](https://github.com/JaysonBucket/JSONlocalizer)** — structure-safe translation for Copilot Studio localization
 
 > 🧪 Going deep on Cowork? See the **[Currently exploring](#-currently-exploring-copilot-cowork-frontier)** section above.
 
@@ -69,9 +63,9 @@ If you're at an organization where adoption is hard, where champions burn out, o
 
 ---
 
-## 💬 Feedback, ideas, war stories
+## 💬 Feedback, ideas, love stories
 
-I'd love to hear how you're using this — what worked, what didn't, what you'd want next. Open an issue on any repo, ping me on [LinkedIn](https://linkedin.com/in/fabiankupfer), or wave at me at [jaysons.dev](https://jaysons.dev).
+I'd love to hear how you're using this — what worked, what didn't, what you'd want next. Open an issue on any repo, ping me on [LinkedIn](https://linkedin.com/in/fabiankupfer).
 
 ⭐ If something here saved you time, a star makes my day (and helps others find it).
 
